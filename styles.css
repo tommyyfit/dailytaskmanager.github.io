@@ -3396,6 +3396,50 @@ select option { background: var(--surface-2); color: var(--text-1); }
   font-size: 0.78rem;
 }
 
+[data-theme="light"] .energy-card,
+[data-theme="light"] .backup-reminder,
+[data-theme="light"] .insight-panel {
+  background:
+    linear-gradient(135deg, rgba(255,255,255,0.98), rgba(248,251,255,0.94)),
+    var(--surface-1);
+  border-color: rgba(31,41,55,0.10);
+  box-shadow: 0 1px 0 rgba(255,255,255,0.92), 0 12px 32px rgba(15,23,42,0.055);
+}
+
+[data-theme="light"] .energy-card-header strong,
+[data-theme="light"] .backup-reminder strong {
+  color: var(--text-1);
+}
+
+[data-theme="light"] .energy-card p,
+[data-theme="light"] .backup-reminder span {
+  color: var(--text-2);
+}
+
+[data-theme="light"] .energy-btn {
+  background: #f8fbff;
+  border-color: rgba(31,41,55,0.10);
+  color: var(--text-2);
+}
+
+[data-theme="light"] .energy-btn:hover {
+  background: #ffffff;
+  border-color: rgba(79,103,246,0.24);
+  color: var(--text-1);
+}
+
+[data-theme="light"] .energy-btn.active {
+  color: #fff;
+  border-color: transparent;
+  background: linear-gradient(135deg, var(--primary), var(--success));
+  box-shadow: var(--shadow-primary);
+}
+
+[data-theme="light"] .backup-reminder-icon {
+  background: rgba(5,150,105,0.10);
+  color: #047857;
+}
+
 .weekly-dashboard {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
@@ -3429,6 +3473,18 @@ select option { background: var(--surface-2); color: var(--text-1); }
   font-size: clamp(0.92rem, 1vw, 1.05rem);
   line-height: 1.25;
   overflow-wrap: anywhere;
+}
+
+[data-theme="light"] .weekly-dashboard {
+  background: rgba(31,41,55,0.10);
+  border-color: rgba(31,41,55,0.10);
+  box-shadow: 0 1px 0 rgba(255,255,255,0.92), 0 12px 32px rgba(15,23,42,0.055);
+}
+
+[data-theme="light"] .weekly-metric {
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.98), rgba(248,251,255,0.95)),
+    var(--surface-1);
 }
 
 .insights-layout {
